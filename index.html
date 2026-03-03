@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <title>Studio Bando</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="site-nav">
+      <div class="nav-inner">
+        <span class="nav-logo" data-page="home" style="cursor:pointer">StudioBando</span>
+        <div class="nav-links">
+          <button data-page="home" class="nav-btn">Home</button>
+          <button data-page="materiali" class="nav-btn">Riassunti</button>
+          <button data-page="quiz-mc" class="nav-btn">Quiz</button>
+          <button data-page="quiz-aperto" class="nav-btn">Domande aperte</button>
+        </div>
+        <button class="nav-hamburger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main content -->
+    <main id="app"></main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
